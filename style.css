@@ -92,6 +92,7 @@ button {
   align-items: center;
   font-size: clamp(12px, 14px, 1.2rem);
   font-family: "Montserrat", sans-serif;
+  font-weight: bolder;
 
   img {
     aspect-ratio: 1;
