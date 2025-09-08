@@ -70,6 +70,8 @@ h2 {
   font-size: clamp(12px, 20px, 1.8rem);
   font-family: "Montserrat", serif;
   font-weight: 400;
+  font-variant: small-caps;
+  letter-spacing: 5px;
   margin-top: 0;
 }
 h1 {
