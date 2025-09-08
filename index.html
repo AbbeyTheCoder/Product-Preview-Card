@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Card Preview</title>
+    <link rel="stylesheet" href="style.scss" />
+    <link
+      rel="shortcut icon"
+      href="Assets/images/favicon-32x32.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <main id="card">
+      <picture>
+        <source
+          media="(min-width: 500px)"
+          srcset="Assets/images/image-product-desktop.jpg"
+        />
+        <source
+          media="(min-width: 0px)"
+          srcset="Assets/images/image-product-mobile.jpg"
+        />
+
+        <img src="Assets/images/icon-cart.svg" alt="cart" />
+      </picture>
+
+      <section>
+        <h2>Perfume</h2>
+        <h1>Gabrielle Essence Eau De Parfum</h1>
+        <p>
+          A floral, solar and voluptuous interpretation composed by Oliver
+          Folge, Perfumer-Creator for the House of
+          <span class="company-name">Chanel</span>
+        </p>
+        <div id="price-tag">
+          <span id="price-tag-new">$149.99</span>
+          <span id="price-tag-old">$169.99</span>
+        </div>
+
+        <button>
+          <img src="Assets/images/icon-cart.svg" alt="Add product to cart" />
+          <span>Add to cart</span>
+        </button>
+      </section>
+    </main>
+  </body>
+</html>
